@@ -19,7 +19,7 @@ Aura Beauty, a Rare Beauty clone, is a makeup brand that challenges typical beau
 ### 5. Search Bar (10/19/2020 - 10/20/2020 ~2 days)
 * Users can search for various products using the search bar
 
-### 6. Reviews(10/21/2020 ~1 day)
+### 6. Reviews (10/21/2020 ~1 day)
 * Users can view all reviews for a product
 * Logged in users can leave a review for a product
 
