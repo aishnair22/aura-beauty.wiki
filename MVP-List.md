@@ -1,4 +1,4 @@
-Aura Beauty, a Rare Beauty clone, is a beauty brand that challenges typical beauty norms and strives to reduce the stigma around mental health.
+Aura Beauty, a Rare Beauty clone, is a makeup brand that challenges typical beauty norms and strives to reduce the stigma around mental health.
 
 ### 1. Hosting on Heroku (10/13/2020 ~0.5 day)
 
