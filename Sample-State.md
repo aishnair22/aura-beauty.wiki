@@ -71,7 +71,8 @@
             reviewForm: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
         },
         session: { 
-            currentUserId: 25
+            currentUserId: 25,
+            Should I have a currentCartId?
         }
     }
 }
