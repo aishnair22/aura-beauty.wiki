@@ -12,6 +12,8 @@
 | `updated_at`    | datetime  | not null                  |
 * index on `email`, unique: true
 * index on `session_token`, unique: true
+
+Associations:
 * has_many :reviews
 * has_one :cart 
 
@@ -20,18 +22,36 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
-| `shade`       | string    | not null              |
 | `description` | text      | not null              |
 | `details`     | text      | not null              |
 | `ingredients` | text      | not null              |
 | `how_to_use`  | text      | not null              |
 | `price`       | integer   | not null              |
-| `category`    | string    | not null              |
+| `category`    | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 * index on `name`
+* index on `category`
+
+Associations:
 * has_many :reviews
-* has_many :cart_items?? Note: I'm unsure on how to link it to a cart
+* has_many :cart_items
+* has_many :shades
+
+### `shades`
+| Column Name  | Data Type | Details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null                       |
+| `image_url`  | string    | not null                       |
+| `product_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* index on `product_id`
+* `product_id` references `products`
+
+Associations:
+* belongs_to :product
 
 ### `cart_items`
 | Column Name  | Data Type | Details                        |
@@ -42,10 +62,14 @@
 | `quantity`   | integer   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `user_id`, unique: true
-* index on `product_id`, unique: true
-* belongs_to :product through `product_id`
-* belongs_to :cart through `cart_id`
+* index on `product_id`
+* index on `cart_id`
+* `product_id` references `products`
+* `cart_id` references `carts`
+
+Associations:
+* belongs_to :product
+* belongs_to :cart
 
 ### `carts`
 | Column Name    | Data Type | Details                        |
@@ -54,8 +78,13 @@
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
-* belongs_to :user through `user_id`
+* index on `user_id` (scoped uniqueness - each user can only have one cart)
+* `user_id` references `users`
+
+Associations:
+* belongs_to :user 
 * has_many :cart_items
+* has_many :products (through association)
 
 ### `reviews`
 | Column Name  | Data Type | Details                        |
@@ -68,7 +97,11 @@
 | `product_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `author_id`, unique: true
-* index on `product_id`, unique: true
-* belongs_to :author through `user_id`
-* belongs_to :product through `product_id`
+* index on `author_id`
+* index on `product_id`
+* `author_id` references `users`
+* `product_id` references `products`
+
+Associations:
+* belongs_to :author
+* belongs_to :product
