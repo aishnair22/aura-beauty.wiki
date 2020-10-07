@@ -72,7 +72,7 @@
         },
         session: { 
             currentUserId: 25,
-            Should I have a currentCartId?
+            currentCartId: 1
         }
     }
 }
