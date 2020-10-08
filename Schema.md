@@ -18,25 +18,39 @@ Associations:
 * has_one :cart 
 
 ### `products`
+| Column Name   | Data Type | Details                       |
+|---------------|-----------|-------------------------------|
+| `id`          | integer   | not null, primary key         |
+| `name`        | string    | not null, indexed             |
+| `description` | text      | not null                      |
+| `details`     | text      | not null                      |
+| `ingredients` | text      | not null                      |
+| `how_to_use`  | text      | not null                      |
+| `price`       | integer   | not null                      |
+| `category_id` | integer   | not null, indexed, foreign key|
+| `created_at`  | datetime  | not null                      |
+| `updated_at`  | datetime  | not null                      |
+* index on `name`
+* index on `category_id`
+* `category_id` references `categories`
+
+Associations:
+* belongs_to :category
+* has_many :reviews
+* has_many :cart_items
+* has_many :shades
+
+### `categories`
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
-| `description` | text      | not null              |
-| `details`     | text      | not null              |
-| `ingredients` | text      | not null              |
-| `how_to_use`  | text      | not null              |
-| `price`       | integer   | not null              |
-| `category`    | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 * index on `name`
-* index on `category`
 
 Associations:
-* has_many :reviews
-* has_many :cart_items
-* has_many :shades
+* has_many :products
 
 ### `shades`
 | Column Name  | Data Type | Details                        |
