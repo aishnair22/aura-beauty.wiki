@@ -21,6 +21,12 @@
                 category: "Face"
             }
         },
+        categories: {
+            2: {
+                id: 2,
+                name: "Face"
+            } 
+        },
         shades: {
             1: {
                 id: 1,
