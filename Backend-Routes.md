@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `users`
-  * `GET /api/users/:user_id` - returns the user's profile
+  *  NB: will access the user's profile through state.currentUser
   * `POST /api/users` - sign up
 
 ### `session`
@@ -17,7 +17,7 @@
   * `GET /api/categories/category_id/products` - returns all products from a specific category (nested route)
 
 ### `cart_items` (can only be accessed for the logged in user)
-  *  can get all the cart_items through user.cart.cart_items
+  *  NB: will return all the cart_items through user.cart.cart_items
   * `POST /api/cart_items` - adds item to cart
   * `PATCH /api/cart_items/:cart_item_id` - edit item in cart (ex: when a user edits the quantity)
   * `DELETE /api/cart_items/:cart_item_id` - remove a cart item
