@@ -68,17 +68,17 @@
                 authorId: 1,
                 productId: 1
             }
-        },
-        ui: {
-            loading: true/false
-        },
-        errors: {
-            login: ["Incorrect email/password combination"],
-            reviewForm: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
-        },
-        session: { 
-            currentUserId: 25,
-            currentCartId: 1
         }
+    },
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect email/password combination"],
+        reviewForm: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
+    },
+    session: { 
+        currentUserId: 25,
+        currentCartId: 1
     }
 }
