@@ -1,14 +1,6 @@
 ``` js
 {
     entities: {
-        users: {
-            1: {
-                id: 1,
-                firstName: "Jane",
-                lastName: "Smith",
-                email: "janesmith@aa.io"
-            }
-        },
         products: {
             1: {
                 id: 1,
@@ -78,7 +70,12 @@
         reviewForm: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
     },
     session: { 
-        currentUserId: 25,
-        currentCartId: 1
+        currentUser: {
+            id: 1,
+            firstName: "Jane",
+            lastName: "Smith",
+            email: "janesmith@aa.io"
+        },
+        currentCartId: 1/ maybe just currentCart??
     }
 }
