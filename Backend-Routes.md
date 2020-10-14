@@ -11,6 +11,7 @@
   * `DELETE /api/session` - log out
 
 ### `products`
+  * `GET /api/products` - returns all products
   * `GET /api/products/:product_id` - returns specific product
 
 ### `categories`
