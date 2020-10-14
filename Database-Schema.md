@@ -30,6 +30,7 @@ Associations:
 | `category_id` | integer   | not null, indexed, foreign key|
 | `created_at`  | datetime  | not null                      |
 | `updated_at`  | datetime  | not null                      |
+* NB: product images stored in AWS
 * index on `name`
 * index on `category_id`
 * `category_id` references `categories`
@@ -57,10 +58,10 @@ Associations:
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `name`       | string    | not null                       |
-| `image_url`  | string    | not null                       |
 | `product_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* NB: shade images stored in AWS
 * index on `product_id`
 * `product_id` references `products`
 
