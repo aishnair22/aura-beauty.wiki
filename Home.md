@@ -1,6 +1,6 @@
 Welcome to the aura-beauty wiki!
 
-[Aura Beauty Live](https://github.com/aishnair22/aura-beauty/wiki/)  
+[Aura Beauty Live](https://aura-beauty.herokuapp.com/#/)  
 
 * [MVP List](https://github.com/aishnair22/aura-beauty/wiki/MVP-List)
 * [Database Schema](https://github.com/aishnair22/aura-beauty/wiki/Database-Schema)
