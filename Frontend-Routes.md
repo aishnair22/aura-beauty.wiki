@@ -9,8 +9,8 @@ Component Structure with Frontend Routes:
         * `SessionForm`
       * `/signup`
         * `SessionForm`
-      * `/users/:userId`
-        * `Profile`
+      * `/account`
+        * `User's Profile`
       * `/cart`
         * `CartIndex`
           * `CartIndexItem`
