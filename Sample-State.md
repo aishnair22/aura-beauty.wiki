@@ -66,8 +66,8 @@
         loading: true/false
     },
     errors: {
-        login: ["Incorrect email/password combination"],
-        reviewForm: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
+        session: ["Incorrect email/password combination"],
+        reviews: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
     },
     session: { 
         currentUser: {
