@@ -2,7 +2,7 @@ Component Structure with Frontend Routes:
 
 * `Root`
   * `App`
-    * `NavBar`
+    * `Header`
       * `/`
         * `Home`
       * `/login`
