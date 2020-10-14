@@ -1,8 +1,8 @@
 Aura Beauty, a Rare Beauty clone, is a makeup brand that challenges typical beauty norms and strives to reduce the stigma around mental health.
 
-### 1. Hosting on Heroku (10/13/2020 ~0.5 day)
+### 1. Hosting on Heroku (10/13/2020)
 
-### 2. New Account Creation, Login, and Demo Login (10/12/2020 - 10/13/2020 ~2 days)
+### 2. New Account Creation, Login, and Demo Login (10/12/2020 - 10/13/2020)
 * Users can sign up, login, and log out
 * Users can use a demo login to try the site
 
