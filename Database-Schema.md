@@ -27,6 +27,7 @@ Associations:
 | `ingredients` | text      | not null                      |
 | `how_to_use`  | text      | not null                      |
 | `price`       | integer   | not null                      |
+| `quote`       | text      | not null                      |
 | `category_id` | integer   | not null, indexed, foreign key|
 | `created_at`  | datetime  | not null                      |
 | `updated_at`  | datetime  | not null                      |
