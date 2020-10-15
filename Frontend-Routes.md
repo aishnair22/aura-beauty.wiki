@@ -21,7 +21,7 @@ Component Structure with Frontend Routes:
         * `ProductsIndexFilteredByCategory`
           * `ProductsIndexItem`
       * `/products/productId`
-        * `ProductsIndexItem`
+        * `ProductShow`
         * `ReviewForm`
         * `ReviewIndex`
           * `ReviewIndexItem`
