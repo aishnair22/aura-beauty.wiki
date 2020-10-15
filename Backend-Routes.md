@@ -15,7 +15,7 @@
   * `GET /api/products/:product_id` - returns specific product
 
 ### `categories`
-  * `GET /api/categories/category_id/products` - returns all products from a specific category (nested route)
+  * `GET /api/categories/:category_id/products` - returns all products from a specific category (nested route)
 
 ### `cart_items` (can only be accessed for the logged in user)
   *  NB: will return all the cart_items through user.cart.cart_items
