@@ -19,14 +19,6 @@
                 name: "Face"
             } 
         },
-        shades: {
-            1: {
-                id: 1,
-                name: "Bliss",
-                image_url: "bliss_blush.png",
-                productId: 1
-            }
-        },
         cartItems: {
             1: {
                 id: 1,
