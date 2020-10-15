@@ -15,12 +15,10 @@ Component Structure with Frontend Routes:
         * `CartIndex`
           * `CartIndexItem`
     * `Main`
-      * `/products`
-        * `ProductsIndex`
       * `/collections/:categoryName`
-        * `ProductsIndexFilteredByCategory`
-          * `ProductsIndexItem`
-      * `/products/:productId`
+        * `ProductIndex`
+          * `ProductIndexItem`
+      * `/products/:productName`
         * `ProductShow`
         * `ReviewForm`
         * `ReviewIndex`
