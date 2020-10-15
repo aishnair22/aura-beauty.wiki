@@ -17,7 +17,7 @@ Component Structure with Frontend Routes:
     * `Main`
       * `/products`
         * `ProductsIndex`
-      * `/category/:categoryName`
+      * `/collections/:categoryName`
         * `ProductsIndexFilteredByCategory`
           * `ProductsIndexItem`
       * `/products/:productId`
