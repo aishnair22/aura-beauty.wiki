@@ -20,7 +20,7 @@ Component Structure with Frontend Routes:
       * `/category/:categoryName`
         * `ProductsIndexFilteredByCategory`
           * `ProductsIndexItem`
-      * `/products/productId`
+      * `/products/:productId`
         * `ProductShow`
         * `ReviewForm`
         * `ReviewIndex`
