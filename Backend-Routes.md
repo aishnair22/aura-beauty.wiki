@@ -15,10 +15,11 @@
   * `GET /api/products/:product_id` - returns specific product
 
 ### `categories`
-  * `GET /api/categories/:category_id/products` - returns all products from a specific category (nested route)
+  * `GET /api/categories` - returns all categories
 
-### `cart_items` (can only be accessed for the logged in user)
-  *  NB: will return all the cart_items through user.cart.cart_items
+### `cart_items`
+  * `GET /api/cart_items` - returns all the cart_items
+  * `GET /api/cart_items/:cart_item_id` - returns specific cart_item
   * `POST /api/cart_items` - adds item to cart
   * `PATCH /api/cart_items/:cart_item_id` - edit item in cart (ex: when a user edits the quantity)
   * `DELETE /api/cart_items/:cart_item_id` - remove a cart item
