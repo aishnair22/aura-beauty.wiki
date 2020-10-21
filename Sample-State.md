@@ -33,16 +33,6 @@
                 quantity: 1
             }
         },
-        carts: {
-            1: {
-                id: 1,
-                userId: 1
-            }, 
-            15: {
-                id: 2,
-                userId: 13
-            }
-        },
         reviews: {
             1: {
                 id: 1,
@@ -67,7 +57,6 @@
             firstName: "Jane",
             lastName: "Smith",
             email: "janesmith@aa.io"
-        },
-        currentCartId: 1/ maybe just currentCart??
+        }
     }
 }
