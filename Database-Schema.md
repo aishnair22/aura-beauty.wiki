@@ -59,7 +59,7 @@ Associations:
 |--------------|-----------|---------------------------------------|
 | `id`         | integer   | not null, primary key                 |
 | `name`       | string    | not null                              |
-| `product_id` | integer   | not null, indexed, unique foreign key |
+| `product_id` | integer   | not null, indexed, unique, foreign key|
 | `created_at` | datetime  | not null                              |
 | `updated_at` | datetime  | not null                              |
 * NB: shade images stored in AWS
