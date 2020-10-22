@@ -55,13 +55,13 @@ Associations:
 * has_many :products
 
 ### `shades`
-| Column Name  | Data Type | Details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `name`       | string    | not null                       |
-| `product_id` | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| Column Name  | Data Type | Details                               |
+|--------------|-----------|---------------------------------------|
+| `id`         | integer   | not null, primary key                 |
+| `name`       | string    | not null                              |
+| `product_id` | integer   | not null, indexed, unique foreign key |
+| `created_at` | datetime  | not null                              |
+| `updated_at` | datetime  | not null                              |
 * NB: shade images stored in AWS
 * index on `product_id`
 * `product_id` references `products`
@@ -94,7 +94,7 @@ Associations:
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
-* index on `user_id` (scoped uniqueness - each user can only have one cart)
+* index on `user_id`, unique: true
 * `user_id` references `users`
 
 Associations:
