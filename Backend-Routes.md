@@ -19,7 +19,6 @@
 
 ### `cart_items`
   * `GET /api/cart_items` - returns all the cart_items
-  * `GET /api/cart_items/:cart_item_id` - returns specific cart_item
   * `POST /api/cart_items` - adds item to cart
   * `PATCH /api/cart_items/:cart_item_id` - edit item in cart (ex: when a user edits the quantity)
   * `DELETE /api/cart_items/:cart_item_id` - remove a cart item
