@@ -1,4 +1,4 @@
-Welcome to the aura-beauty wiki!
+Welcome to the Aura Beauty wiki!
 
 [Aura Beauty Live](https://aura-beauty.herokuapp.com/#/)  
 
