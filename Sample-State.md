@@ -29,7 +29,7 @@
             2: {
                 id: 2,
                 productId: 1,
-                cartId: 15
+                cartId: 15,
                 quantity: 1
             }
         },
