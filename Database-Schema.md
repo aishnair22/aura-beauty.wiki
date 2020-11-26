@@ -66,6 +66,7 @@ Associations:
 
 Associations:
 * belongs_to :product
+* has_many :cart_items
 
 ### `cart_items`
 | Column Name  | Data Type | Details                        |
@@ -74,16 +75,19 @@ Associations:
 | `product_id` | integer   | not null, indexed, foreign key |
 | `cart_id`    | integer   | not null, indexed, foreign key |
 | `quantity`   | integer   | not null                       |
+| `shade_id`   | integer   | optional, foreign key          |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * index on `product_id`
 * index on `cart_id`
 * `product_id` references `products`
 * `cart_id` references `carts`
+* `shade_id` references `shades`
 
 Associations:
 * belongs_to :product
 * belongs_to :cart
+* belongs_to :shade
 
 ### `carts`
 | Column Name    | Data Type | Details                                |
