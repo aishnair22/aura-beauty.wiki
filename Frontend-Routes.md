@@ -20,7 +20,4 @@ Component Structure with Frontend Routes:
           * `ProductIndexItem`
       * `/products/:productName`
         * `ProductShow`
-        * `ReviewForm`
-        * `ReviewIndex`
-          * `ReviewIndexItem`
     * `Footer`
