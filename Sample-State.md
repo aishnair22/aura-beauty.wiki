@@ -32,24 +32,10 @@
                 cartId: 15,
                 quantity: 1
             }
-        },
-        reviews: {
-            1: {
-                id: 1,
-                title: "Amazing!",
-                body: "Love this product, it works so well!", 
-                score: 5,
-                authorId: 1,
-                productId: 1
-            }
         }
     },
-    ui: {
-        loading: true/false
-    },
     errors: {
-        session: ["Incorrect email/password combination"],
-        reviews: ["Title cannot be blank, Body cannot be blank, Must be logged in to leave a review"]
+        session: ["Incorrect email/password combination"]
     },
     session: { 
         currentUser: {
@@ -57,6 +43,10 @@
             firstName: "Jane",
             lastName: "Smith",
             email: "janesmith@aa.io"
+        },
+        currentCart: {
+            id: 1,
+            user_id: 1
         }
     }
 }
