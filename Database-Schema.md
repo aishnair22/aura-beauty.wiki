@@ -14,7 +14,6 @@
 * index on `session_token`
 
 Associations:
-* has_many :reviews
 * has_one :cart 
 
 ### `products`
@@ -38,7 +37,6 @@ Associations:
 
 Associations:
 * belongs_to :category
-* has_many :reviews
 * has_many :cart_items
 * has_many :shades
 
@@ -101,23 +99,3 @@ Associations:
 * belongs_to :user 
 * has_many :cart_items
 * has_many :products (through association)
-
-### `reviews`
-| Column Name  | Data Type | Details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `title`      | string    | not null                       |
-| `body`       | text      | not null                       |
-| `score`      | integer   | not null                       |
-| `author_id`  | integer   | not null, indexed, foreign key |
-| `product_id` | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-* index on `author_id`
-* index on `product_id`
-* `author_id` references `users`
-* `product_id` references `products`
-
-Associations:
-* belongs_to :author
-* belongs_to :product
